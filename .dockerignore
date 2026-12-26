@@ -1,0 +1,31 @@
+# Python environment (no need to upload installed packages)
+.venv/
+venv/
+env/
+
+# Python temporary files (Python can create them again)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Git files (not needed in the project upload)
+.git/
+
+# Secret files (keep passwords and API keys safe)
+.env
+.env.*
+
+# Test files (can be created again when running tests)
+.pytest_cache/
+.coverage
+htmlcov/
+
+# VS Code settings (other developers can use their own settings)
+.vscode/
+
+# Computer files (not needed to run the project)
+.DS_Store
+Thumbs.db
+
+# Log files (not needed to run the project)
+*.log
